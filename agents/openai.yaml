@@ -1,0 +1,7 @@
+interface:
+  display_name: "Emby Library Organizer"
+  short_description: "按 Emby NFO 规范批量整理本地/NAS 视频、自动抽帧封面与完整性校验"
+  brand_color: "#52B54B"
+  default_prompt: "使用 emby-library-organizer skill，按 Emby NFO 规范整理指定目录并生成封面与核验报告。"
+policy:
+  allow_implicit_invocation: true
